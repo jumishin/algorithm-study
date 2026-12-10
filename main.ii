@@ -1,0 +1,14 @@
+# 1 "main.cpp"
+# 1 "<built-in>" 1
+# 1 "<built-in>" 3
+# 531 "<built-in>" 3
+# 1 "<command line>" 1
+# 1 "<built-in>" 2
+# 1 "main.cpp" 2
+int main(){
+ int a = 10;
+ int b = 20;
+ int c = a + b;
+
+ return c;
+}
